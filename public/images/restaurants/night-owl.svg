@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <rect width="120" height="120" fill="#FFF8F5"/>
+  <!-- Minimal toasted wrap roll -->
+  <g transform="rotate(-18 46 66)">
+    <rect x="22" y="52" width="48" height="24" rx="12" fill="#FFFFFF" stroke="#FF5200" stroke-width="2.5"/>
+    <path d="M36 53V75M52 53V75" stroke="#FDBA74" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <!-- Minimal chai cup -->
+  <path d="M68 58H94L90 86C89.6 88.8 87.2 91 84.4 91H77.6C74.8 91 72.4 88.8 72 86L68 58Z" fill="#FFFFFF" stroke="#374151" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M70 66H92" stroke="#FF5200" stroke-width="2.5"/>
+  <path d="M76 47C76 43 79 41 79 37M84 47C84 43 87 41 87 37" stroke="#9CA3AF" stroke-width="2" stroke-linecap="round"/>
+</svg>

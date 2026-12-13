@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <rect width="120" height="120" fill="#FFF8F5"/>
+  <!-- Minimal South Indian thali plate -->
+  <circle cx="60" cy="62" r="38" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <circle cx="60" cy="62" r="31" stroke="#E5E7EB" stroke-width="1.5"/>
+  <!-- 3 small katori bowls at top -->
+  <circle cx="43" cy="46" r="8" fill="#FFF8F5" stroke="#FF5200" stroke-width="2"/>
+  <circle cx="60" cy="41" r="8" fill="#FFF8F5" stroke="#374151" stroke-width="2"/>
+  <circle cx="77" cy="46" r="8" fill="#FFF8F5" stroke="#FF5200" stroke-width="2"/>
+  <!-- Rice & main portion -->
+  <ellipse cx="60" cy="70" rx="18" ry="12" fill="#F9FAFB" stroke="#374151" stroke-width="2"/>
+</svg>
