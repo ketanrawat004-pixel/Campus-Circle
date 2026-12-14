@@ -23,11 +23,15 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   if (isAuthCallback) {
     return (
       <div className="mx-auto flex min-h-screen w-full max-w-[430px] flex-col border-x border-neutral-200 bg-white">
-        <header className="border-b border-neutral-200 px-4 py-4">
-          <Link
-            href="/"
-            className="text-[17px] font-bold text-neutral-900"
-          >
+        <header className="flex items-center gap-2.5 border-b border-neutral-200 px-4 py-3.5">
+          <img
+            src="/images/swiggy-logo.png"
+            alt="Swiggy"
+            width={28}
+            height={28}
+            className="h-7 w-7 shrink-0 rounded-lg object-cover"
+          />
+          <Link href="/" className="text-[17px] font-bold text-neutral-900">
             {CAMPUS_CONFIG.appName}
           </Link>
         </header>
@@ -80,19 +84,28 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     <div className="mx-auto flex min-h-screen w-full max-w-[430px] flex-col border-x border-neutral-200 bg-white">
       <header className="sticky top-0 z-20 border-b border-neutral-200 bg-white px-4 py-3">
         <div className="flex items-center justify-between gap-2">
-          <div className="min-w-0">
-            <div className="flex items-center gap-1.5">
-              <MapPinIcon className="h-4 w-4 shrink-0 text-[#FF5200]" />
+          <div className="flex min-w-0 items-center gap-2.5">
+            <Link href="/" className="shrink-0">
+              <img
+                src="/images/swiggy-logo.png"
+                alt="Swiggy"
+                width={34}
+                height={34}
+                className="h-[34px] w-[34px] rounded-lg object-cover"
+              />
+            </Link>
+            <div className="min-w-0">
               <Link
                 href="/"
-                className="truncate text-[17px] font-bold leading-tight text-neutral-900"
+                className="block truncate text-[17px] font-bold leading-tight text-neutral-900"
               >
                 {CAMPUS_CONFIG.appName}
               </Link>
+              <p className="mt-0.5 flex items-center gap-1 truncate text-xs text-neutral-500">
+                <MapPinIcon className="h-3 w-3 shrink-0 text-[#FF5200]" />
+                <span className="truncate">{CAMPUS_CONFIG.hostelGate}</span>
+              </p>
             </div>
-            <p className="mt-0.5 truncate pl-5 text-xs text-neutral-500">
-              {CAMPUS_CONFIG.hostelGate}
-            </p>
           </div>
           <div className="shrink-0 rounded-full border border-neutral-200 bg-neutral-50 px-2.5 py-1 text-[11px] font-medium tabular-nums text-neutral-700">
             Week {state.currentWeek} · Day {state.currentDay}
