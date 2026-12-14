@@ -137,7 +137,7 @@ export default function HomePage() {
       {/* Active Order Live Strip */}
       {latestActiveOrder && (
         <Link
-          href={`/orders/${latestActiveOrder.id}`}
+          href={`/orders?id=${encodeURIComponent(latestActiveOrder.id)}`}
           aria-label="Active order"
           className="flex items-center justify-between gap-3 rounded-xl border border-[#FF5200] bg-[#FFF8F5] p-3.5"
         >

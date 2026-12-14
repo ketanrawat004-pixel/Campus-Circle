@@ -99,7 +99,7 @@ export default function ActivityPage() {
               return (
                 <Link
                   key={order.id}
-                  href={`/orders/${order.id}`}
+                  href={`/orders?id=${encodeURIComponent(order.id)}`}
                   className="block rounded-xl border border-neutral-200 bg-white p-4 hover:border-[#FF5200]"
                 >
                   <div className="flex items-start justify-between gap-2">

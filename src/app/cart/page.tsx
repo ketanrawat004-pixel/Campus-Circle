@@ -58,7 +58,7 @@ export default function CartPage() {
 
     const res = placeOrder();
     if (res.ok) {
-      router.push(`/orders/${res.orderId}`);
+      router.push(`/orders?id=${encodeURIComponent(res.orderId)}`);
     } else {
       setErrorMsg(res.message);
       setIsSubmitting(false);

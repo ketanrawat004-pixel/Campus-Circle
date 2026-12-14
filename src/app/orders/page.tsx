@@ -1,8 +1,8 @@
 "use client";
 
-import React from "react";
+import React, { Suspense } from "react";
 import Link from "next/link";
-import { useParams } from "next/navigation";
+import { useSearchParams } from "next/navigation";
 import {
   CAMPUS_CONFIG,
   ORDER_STATUS_SEQUENCE,
@@ -24,9 +24,9 @@ const STATUS_SUBTITLE: Record<OrderStatus, string> = {
   Collected: "Picked up at hostel gate",
 };
 
-export default function OrderStatusPage() {
-  const params = useParams<{ orderId: string }>();
-  const orderId = params?.orderId ?? "";
+function OrderStatusContent() {
+  const searchParams = useSearchParams();
+  const orderId = searchParams.get("id") ?? "";
   const { state, advanceOrderStatus } = useAppState();
 
   const order = state.orders.find((o) => o.id === orderId);
@@ -46,7 +46,9 @@ export default function OrderStatusPage() {
             Order not found
           </h1>
           <p className="mt-1 text-xs text-neutral-600">
-            We could not find order {orderId} in saved activity.
+            {orderId
+              ? `We could not find order ${orderId} in saved activity.`
+              : "No order ID was provided."}
           </p>
           <Link
             href="/"
@@ -269,5 +271,20 @@ export default function OrderStatusPage() {
         </Link>
       </div>
     </div>
+  );
+}
+
+export default function OrderStatusPage() {
+  return (
+    <Suspense
+      fallback={
+        <div className="space-y-4">
+          <div className="h-24 rounded-xl border border-neutral-200 bg-neutral-50" />
+          <div className="h-44 rounded-xl border border-neutral-200 bg-neutral-50" />
+        </div>
+      }
+    >
+      <OrderStatusContent />
+    </Suspense>
   );
 }
